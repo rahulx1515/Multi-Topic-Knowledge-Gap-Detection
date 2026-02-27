@@ -42,19 +42,22 @@ This project detects topic-wise weaknesses automatically using Machine Learning.
 
 ---
 
-## 🏗️ Project Structure
+## 📂 Project Structure
 
-
-Student-Weak-Topic-ML
+```
+Multi-Topic-Knowledge-Gap-Detection
 │
-├── data/students_topics.csv
+├── data/
+│   └── students_topics.csv
+│
 ├── generate_data.py
 ├── train_model.py
 ├── predict.py
 ├── multi_topic_model.pkl
 ├── scaler.pkl
-└── requirements.txt
-
+├── requirements.txt
+└── README.md
+```
 
 ## ▶️ How to Run
 
@@ -83,4 +86,5 @@ Student-Weak-Topic-ML
 
 ## 👨‍💻 Author
 Rahul  
+
 B.Tech CSE
